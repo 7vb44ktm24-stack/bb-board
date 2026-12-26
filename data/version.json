@@ -1,0 +1,39 @@
+{
+ "v": 2,
+ "hash": "e072d50823e44b12",
+ "built_utc": "2026-12-26T16:20:12Z",
+ "checked_utc": "2026-12-26T16:21:31Z",
+ "app": "07e147fcf7a6",
+ "talk": "50d862266c32",
+ "parts": "O0zs10SdbyQnWofwg0XLYm",
+ "funnel": {
+  "id": "yscxClp_ylrSGhokGi7ZnE",
+  "made": "2026-12-26 09:06"
+ },
+ "funnels": {
+  "football": {
+   "id": "_bkqOu0KO86RsTpkftSG6e",
+   "made": "2026-12-25 10:09"
+  },
+  "basket_team": {
+   "id": "Tazb5pvthY3se9HclXoyDF",
+   "made": "2026-12-25 10:06"
+  },
+  "basket_player": {
+   "id": "rDR_rDRa7rhzEJUKvNlzCk",
+   "made": "2026-12-25 10:07"
+  },
+  "tennis": {
+   "id": "g04MoNqSXMh9y8B8FSVs7Y",
+   "made": "2026-12-25 10:12"
+  },
+  "nhl": {
+   "id": "afuAiT4fWsavRGQLCp3yjY",
+   "made": "2026-12-25 10:15"
+  },
+  "extras": {
+   "id": "3Wj99WoVdjffhCVMwWfIQV",
+   "made": "2026-12-25 10:15"
+  }
+ }
+}
